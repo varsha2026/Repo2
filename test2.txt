@@ -1,0 +1,12 @@
+ Volume in drive C is OS
+ Volume Serial Number is 8CF2-19C7
+
+ Directory of C:\Users\varsh\Desktop\My-Project
+
+06/22/2026  05:01 PM    <DIR>          .
+06/22/2026  05:01 PM    <DIR>          ..
+06/22/2026  04:23 PM               399 index.html
+06/22/2026  05:01 PM                 0 test2.txt
+06/22/2026  04:22 PM                12 vt1.txt
+               3 File(s)            411 bytes
+               2 Dir(s)  375,586,766,848 bytes free
